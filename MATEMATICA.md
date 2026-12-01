@@ -4,7 +4,7 @@ Este documento detalha o modelo matemático por trás da implementação do **Pe
 
 ---
 
-## 1. Mapeamento de Espaço e Localização na Grade (`gradient.py`)
+## 1. Mapeamento de Espaço e Localização na Grade (`perlin_noise.py`)
 
 Diferente do ruído branco (onde cada pixel recebe um valor aleatório independente), o Perlin Noise atribui **direções aleatórias** aos vértices de uma grade fixa e calcula a influência dessas direções sobre cada ponto interno da célula.
 

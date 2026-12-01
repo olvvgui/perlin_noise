@@ -10,7 +10,7 @@ Implementação do zero em Python do algoritmo de **Perlin Noise 2D**, inspirada
 
 ## O que este projeto faz
 
-* **Motor de Ruído Próprio (`gradient.py`):** Gera ruído coerente sem depender de bibliotecas prontas, implementando sorteio isotrópico de gradientes, produto escalar, curva de suavização quíntica (*fade*) e interpolação bilinear.
+* **Motor de Ruído Próprio (`perlin_noise.py`):** Gera ruído coerente sem depender de bibliotecas prontas, implementando sorteio isotrópico de gradientes, produto escalar, curva de suavização quíntica (*fade*) e interpolação bilinear.
 * **Álgebra Vetorial (`vector.py`):** Biblioteca 2D escrita do zero para manipulação de pontos, versores, normas euclidianas e projeções escalares.
 * **Visualizador da Grade (`main.py`):** Interface interativa em Pygame que exibe o campo de ruído em escala de cinza sobreposto aos vértices da grade e às setas dos vetores gradiente.
 * **Gerador Topológico Animado (`gerar_gif.py`):** Combina múltiplas oitavas de ruído (fBm) e projeção isométrica para renderizar a formação de uma montanha com curvas de nível e exportá-la em `.gif`.
@@ -23,7 +23,7 @@ Implementação do zero em Python do algoritmo de **Perlin Noise 2D**, inspirada
 perlin_noise/
 ├── main.py          # Visualizador 2D da grade, setas gradiente e textura do ruído
 ├── gerar_gif.py     # Renderizador da animação topológica 3D (topologia.gif)
-├── gradient.py      # Núcleo matemático do Perlin Noise 2D
+├── perlin_noise.py      # Núcleo matemático do Perlin Noise 2D
 ├── vector.py        # Classe de álgebra linear e operações vetoriais 2D
 ├── topologia.gif    # Animação gerada pelo algoritmo
 ├── MATEMATICA.md    # Documentação técnica e demonstrações matemáticas completas
